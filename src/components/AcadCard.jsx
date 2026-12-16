@@ -3,6 +3,7 @@ import './academic.css'
 import Accordion from 'react-bootstrap/Accordion';
 import grpphto from "./images/group_photo20232.jpg"
 import stat from "./images/stat4.png"
+import pgPhdRulesPdf from "./images/PG-PhD-Rules-and-Policies-May-2026.pdf"
 
 const AcadCard = () => {
 
@@ -68,9 +69,10 @@ https://academic.iiti.ac.in/phdadvt.php  for more details)
 
 
 
-        <div className="res-acc-body"> <a href="https://academic.iiti.ac.in/Document/new2023/2023-July-PG-PhD-Rules+Policies+Curriculum+Syllabi-of-Courses%2029%20August%202023.pdf">Rules, Policies, Curriculum and
-Courses of Study</a></div> 
-        <div className="res-acc-body"> <a href="https://academic.iiti.ac.in:8443/nregistration.jsp"> Addmission to PhD</a></div> 
+        <div className="res-acc-body"> <a href={pgPhdRulesPdf} target="_blank" rel="noreferrer">Rules, Policies, Curriculum and
+Courses of Study</a></div>
+        <div className="res-acc-body"> <a href="https://phdapply.iiti.ac.in/" target="_blank" rel="noreferrer">Admission to PhD</a></div>
+        <div className="res-acc-body"> <a href="https://www.iiti.ac.in/admissions/phd_info/engineering/important_dates" target="_blank" rel="noreferrer">Important Dates</a></div>
         </Accordion.Body>
       </Accordion.Item>
     
