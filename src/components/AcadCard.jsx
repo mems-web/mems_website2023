@@ -4,6 +4,8 @@ import Accordion from 'react-bootstrap/Accordion';
 import grpphto from "./images/group_photo20232.jpg"
 import stat from "./images/stat4.png"
 import pgPhdRulesPdf from "./images/PG-PhD-Rules-and-Policies-May-2026.pdf"
+import academicCalendarPdf from "./images/Academic-Calendar-2026-27.pdf"
+import holidayListPdf from "./images/Holiday-List-2026.pdf"
 
 const AcadCard = () => {
 
@@ -77,12 +79,12 @@ Courses of Study</a></div>
       </Accordion.Item>
     
       <Accordion.Item eventKey="4">
-        <Accordion.Header><div className="acad-head1">Academic Calender for the year 2023-24
+        <Accordion.Header><div className="acad-head1">Academic Calendar for the year 2026-27
 UG
 PG/PHD</div></Accordion.Header>
         <Accordion.Body>
-        <div className="res-acc-body"> <a href="https://mail-attachment.googleusercontent.com/attachment/u/0/?ui=2&ik=739b4cf4d3&attid=0.1&permmsgid=msg-f:1768679276744765627&th=188b9c6e6bf770bb&view=att&disp=inline&saddbat=ANGjdJ_f1Elr3wk87NkgSZrscw5lBlvERw8ECzD5Bx8xZKCxhlcYxa6sqf4LM5UIlMp6OP9pTBJJAC9jbVowwyp18dtpuCpx_FOuuOseKwGFuEAq_RK60VqpYyNgADwiFz6Z9J2oVnqht_x1hvTWrDBy2NVKRVHQxn8N7bF5vwxoBgH3aL8ygXsT2OPDED-Ubec6emnigDxlRxFWMTLtdpzecgHLURfmFpA7BsDn5HEjj2yxhY2hPDUIEVtx5SOfW6lyVujv_llHEZicq2F0Ckmr22HCL7mkoHtev3nIBaXSpASadMIz0sLxvYHkMJn_4iuSsd-kX2qTAtn9TjlvW9U1WUyVYp-Q9kvmoJDIu_6cGukfFkEPYuu7RNLjyqx_Zh6yUzM_R5Hv5ylklmhkVv9nwy-zKszxYAxpvTUAFxBeiTYNg_SESDNI8Zgrmo-BpXWjooke8Xs99zxPupCZcOBx9iURKnVuxwzLMtNNsa_LZkGsxJsnUKezSAz1uI-N-EQxmzAi1qad-4AbqB_aLsTDj8V0QgYgj35VajyrOofVozONGKD41JCiaJhayxEBuchGzZHgAkcV4qWENx9crtmIlwRXXFvO5yRUgLuMkI0EUw-FvW461Zs0ndIru99zLnACx2LBGiTaoU7cjWseVuyuIXmimcpu6YUN_rCkOvHK_Nbos-CrlWXMSI0sJ0oCJh2dfB59hmW0sgSYrUdc-L3C83406v7UCWFLtWTYMMuLYCnnwmHQ7G2_wK8d8fTIAF6sMpLLhx2L4Qm9I3U5LFD4UhHhGC10lVL1T6Hx5DnurAg8P4OuvM2i8abU3LvNu020mk5psH7qZB3_BCG_wNXroTlP1M3-CVK7cl6cUT6QRPYH5BHGOz3LECfKi5hiqOkV_m5gNmpgtneniUpxSxPRuCo2HUwIyezt2wC70goKJ7MFtShKP8v3m_XwaTwuJO8HEUFiujpxPXbfZzTg6pibGqFH76BoeTfSEkkZQC265Q5tSFU7fRveQ01qs5JJzI-eS-IdOa69HTAkzdGK2thXVW4C9FhmpldulEhHM0IOb5EKLZtmKiXqBYYhEBwML7Zh0cdoIRHzecYjrnmv5GsIHLkGSzzmpFQNjYg9xQ" target='_blank' rel="noreferrer"> click here to View the Academic Calender</a></div> 
-        <div className="res-acc-body"> <a href="https://mail-attachment.googleusercontent.com/attachment/u/0/?ui=2&ik=739b4cf4d3&attid=0.2&permmsgid=msg-f:1784633122427770085&th=18c44a5e94b414e5&view=att&disp=inline&saddbat=ANGjdJ_dEP9jmFCn-t4thT17p3cijwbxUGwH-DWZVNuEvGJxrArsAE7LJ1ehwQvFz_a2P2IAy1v9ZgXkHIsNOAvBzpoK6coqdaOCbxE8n67wZz0UkctYp0PCwhhhXci4KOkIeEc1zbtptMy94O4LE_OeM79z5w2uK0ufwNXxrNdBzpOgOQm6USvTGrhpvZQ05xHBnrHkM7M_cZ6I_f83xcf0_oWhA2PzI6hnilQqGkUL6TmqkNglIktWZyA3BM_gEkZwXxC-bT3lphyesk2tu_lsJrLiposLGl8WfajAE6SS_hZJ78wHo92Ox3jMb-c2ip01wSbUY7TzzEDxrcPSKvXTpv2Q6LWBCTMGm07rmYqzCwRMJKTqsV25G1YO80jYMCohl8CHHjz_-6jSScfQHX9GuWZuYQjNEcWuJzvI5x8qm_K7hxvVlKUtShynhCgQWOQDFrokQw52THrqTIKFCqADBwItKkSRqPZyCXng9ON5kYSa07FS3NF-77FvOzqkS8lhK8xzPBgV61sVZ7pVBLPupsbiGEgPPz4NLmrmD-EfM-khKprqXOnRoOaQZYVUHHqeW2_0Xtftd82d-g2QoFlLKG2SqjTQ6WExi-BrgpVM7RtM8Eq0Fs3wejWO5ebbODewcEVU2FT5Kn35yZ3SvUEtLQS5mhdfeH3nAH3T4_HwGj24z2ZtVj746k4qOcDRxB2Uq_KrZNVakQa6Tu3POYoETb5as-47o6FQwqwHCrNB-d7Au-B_cRJXsBPXfFOhmgOJNc0WZZQtAG2TEskqSS9RNAtR4MkW_THqM0wc-KfQqnZ9AQ658cWBN8S_GpdyFnKduYFN1Xd5bGFTfry8jjyDvBLepRI_ukf-uRVZcws0qc2K61Chb6Wl_w9txND2-q8XjtYMKoPH9c_DAQoD2aA8iOQCGORGP5ek3ig3vzHl8yucNHreSA3AMgwCH-rA5J3u50uTM3zveBCUTSN-dVKR1ChfA3K0oMbLM--T5JCu4iYhY71gnCtdu6rF8o2vap-hJrIpuKcPfar-CzKAIpKx4cIts4HRsCHeUb9qYin3qKm5jHWR6P7aNbrfshjSWugOxwHYH7caGL1rrOE2DTM6ORbpzpRUq3tfiF6jyQ"  target='_blank' rel="noreferrer"> List of Holidays</a></div> 
+        <div className="res-acc-body"> <a href={academicCalendarPdf} target='_blank' rel="noreferrer"> click here to View the Academic Calendar</a></div> 
+        <div className="res-acc-body"> <a href={holidayListPdf} target='_blank' rel="noreferrer"> List of Holidays</a></div> 
 
         </Accordion.Body>
       </Accordion.Item>
